@@ -161,7 +161,7 @@ While the standard dichotomous binary submodular setting admits simple sequentia
 <!-- ##### Peeling Half the Onion: Embedding $k$-Outerplanar Graphs into $L_1$ and Trees
 
 [Vinayak](https://groups.cs.umass.edu/theory/) (UMass Amherst) --  *(special time!) Thursday, November 12 @ 3pm, CSL E239*
-<details markdown="1" open="1">
+<details markdown="1">
 <summary>Abstract</summary>
   
 How well can the shortest path distances of a graph be represented by distances in the $L_1$ metric? This geometric question is closely connected to multicommodity flows: a low-distortion embedding bounds the gap between sparsest cut and maximum concurrent flow. A longstanding conjecture (with a proof recently proposed by OpenAI) states that every planar graph metric admits an $L_1$ embedding with constant distortion.
@@ -177,14 +177,14 @@ This is based on joint work with Hsien-Chih Chang, Jonathan Conroy, William Elio
 ##### A Polynomial Coreset for Furthest Neighbor in Planar Metrics
 
 [Hector Tierno](https://groups.cs.umass.edu/theory/) (UMass Amherst) --  *Wednesday, November 18 @ noon*
-<details markdown="1" open="1">
+<details markdown="1">
 <summary>Abstract</summary>
   
 We study the worst-case minimum size of an \eps-coreset for approximate furthest neighbors (equiv. 'strong' 1-center) in planar metrics. To do so, we show that the maximum size of the coreset is bounded by a function of the maximum number of pairs (the index) of a structure called an \eps-comatching. The \eps-comatching index is related to \eps-scattering dimension, introduced by Abbasi et al. in 2023 as a sibling notion to doubling dimension.
 In particular, a result of Pilipczuk and Bourneuf bounds the \eps-scatter dimension by 2^poly(1/\eps) in planar metrics, which implies a matching 2^poly(1/\eps) bound on the size of \eps-coreset for approximate furthest neighbors. The \eps-scattering dimension has an exponential 2^poly(1/\eps) lower bound in planar metrics, in contrast, we show that the \eps-comatching index is bounded by a polynomial, yielding a poly size \eps-coreset.
 
 </details>
-<details markdown="1" open="1">
+<details markdown="1">
 <summary>Bio</summary>
 
 Hector Tierno is a graduate student at the College of Information and Computer Sciences, UMass Amherst. Prior to that, he obtained a B.Sc (joint mathematics and computer science) from Harvey Mudd College in 2023. His research interests include planar graphs, digraphs, and algorithms.
@@ -198,19 +198,23 @@ Hector Tierno is a graduate student at the College of Information and Computer S
 
 <hr>
 
-##### TBD
+##### Information Asymmetry: New Frontiers
 
 [Konstantin Zabarnyi](https://zabarnyi.cswp.cs.technion.ac.il) (Yale) --  *Wednesday, December 2 @ noon*
 <details markdown="1" open="1">
 <summary>Abstract</summary>
   
-Abstract TBA
+The economic importance of such fields as strategic communication, mechanism design, and contract design naturally leads to the following question: How to strategically plan the information flow in a setting with asymmetric information? In this talk, I shall present our recent contributions to some of the underexplored settings with information asymmetry from the algorithmic perspective.
+
+The two leading paradigms for strategic communication are Bayesian persuasion, which assumes that the sender of information can commit to an information disclosure policy, and cheap talk, in which the sender conveys information without any commitments. We initiate the study of computational aspects of cheap talk. We show that unlike in Bayesian persuasion, finding the optimal behavior in cheap talk (both for the sender and the receiver) is NP-complete. However, we identify natural special cases in which cheap talk is computationally tractable.
+
+In the framework of multi-receiver Bayesian persuasion, we analyze scenarios with intricate communication structures. We provide polynomial-time algorithms for solving multi-receiver persuasion in which the communication structure hierarchy is given by a directed forest, provided that the sender’s utility function is either modular or symmetric. We also provide approximation algorithms for the supermodular and submodular cases, with the approximation ratio depending linearly on the depth of the forest. These results improve multiple well-known computational tractability results on private Bayesian persuasion to much more general frameworks using techniques inspired by optimal transport theory.
 
 </details>
 <details markdown="1">
 <summary>Bio</summary>
 
-Bio TBA
+Konstantin Zabarnyi is a postdoc at the Center for Algorithms, Data, and Market Design at Yale, hosted by Dirk Bergemann and Yang Cai. His research interests include strategic communication, mechanism design, contract design, and robustness, with a special focus on algorithmic aspects and applications to multi-agent systems. He earned his Ph.D. in computer science at the Technion – Israel Institute of Technology, advised by Yakov Babichenko and Inbal Talgam-Cohen. His Ph.D. thesis was awarded the SIGecom Doctoral Dissertation Award. During his Ph.D. years, he was awarded the PBC (VATAT) Scholarship in Data Science, the Student Research Prize for Cross-PI Collaboration in Data Science Funded by PBC (VATAT), and an Outstanding Teaching Assistant Award from the Technion.
 
 </details>
 
