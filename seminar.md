@@ -211,7 +211,7 @@ The two leading paradigms for strategic communication are Bayesian persuasion, w
 In the framework of multi-receiver Bayesian persuasion, we analyze scenarios with intricate communication structures. We provide polynomial-time algorithms for solving multi-receiver persuasion in which the communication structure hierarchy is given by a directed forest, provided that the sender’s utility function is either modular or symmetric. We also provide approximation algorithms for the supermodular and submodular cases, with the approximation ratio depending linearly on the depth of the forest. These results improve multiple well-known computational tractability results on private Bayesian persuasion to much more general frameworks using techniques inspired by optimal transport theory.
 
 </details>
-<details markdown="1">
+<details markdown="1" open="1">
 <summary>Bio</summary>
 
 Konstantin Zabarnyi is a postdoc at the Center for Algorithms, Data, and Market Design at Yale, hosted by Dirk Bergemann and Yang Cai. His research interests include strategic communication, mechanism design, contract design, and robustness, with a special focus on algorithmic aspects and applications to multi-agent systems. He earned his Ph.D. in computer science at the Technion – Israel Institute of Technology, advised by Yakov Babichenko and Inbal Talgam-Cohen. His Ph.D. thesis was awarded the SIGecom Doctoral Dissertation Award. During his Ph.D. years, he was awarded the PBC (VATAT) Scholarship in Data Science, the Student Research Prize for Cross-PI Collaboration in Data Science Funded by PBC (VATAT), and an Outstanding Teaching Assistant Award from the Technion.
@@ -220,22 +220,17 @@ Konstantin Zabarnyi is a postdoc at the Center for Algorithms, Data, and Market 
 
 <hr>
 
-##### TBD
+##### Qubits on Rails: Multi-Agent Routing for Neutral-Atom Quantum Processors
 
 [Phillip Weinberg](https://www.linkedin.com/in/phillip-weinberg-a8a55262/) (QuEra Computing) --  *Wednesday, December 9 @ noon*
-<details markdown="1">
+<details markdown="1" open="1">
 <summary>Abstract</summary>
   
-Abstract TBA
+In a neutral-atom quantum computer, the qubits are individual atoms held in a grid of optical traps. A two-qubit gate can only be applied to two atoms that sit next to each other. Compiling a quantum program therefore involves a transport problem in addition to gate scheduling. Atoms must be moved repeatedly so that each pair of qubits the circuit entangles is brought together before its gate. The device that moves the atoms is an acousto-optic deflector (AOD), and its geometry determines which moves are possible. An AOD draws a set of horizontal and vertical lines across the plane of the processor. Each intersection of a horizontal and a vertical line forms an optical trap, which can hold an atom and carry it along as the lines move. The lines can slide, but they can never cross, merge, or split. 
+
+On top of this primitive, we define a graph embedded in the processor plane whose nodes are trap locations and whose edges, called lanes, are the possible transport paths for atoms. The lanes are grouped into buses. A bus is a set of lanes whose sources and destinations both satisfy the AOD constraint, so the lanes of a bus can be used in the same move. This turns a continuous control problem into a discrete one, which we reformulate as a multi-agent pathfinding (MAPF) problem with a twist. Agents do not move individually. Each step selects one bus and one rectangle of atoms that move together, so a shape constraint on the move itself is added to the usual collision rules. We examine which standard MAPF techniques carry over to this setting and which do not. A final extension concerns the use of two AODs. With two AODs, the forward and backward moves along a lane can be executed at the same time, which exchanges the atoms at its two ends. Lane routing then becomes a token swapping problem on the lane graph, where the rectangle constraint determines which swaps are available.
 
 </details>
-<details markdown="1">
-<summary>Bio</summary>
-
-Bio TBA
-
-</details>
-
 <hr>
 
 <!-- ##### TBD
